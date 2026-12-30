@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Multi-Stack Karaoke Studio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="stage-box">
+        <h2>Karaoke Video &amp; Live Mic Studio</h2>
+        <canvas id="karaokeCanvas" width="1280" height="720"></canvas>
+
+        <div class="controls">
+            <input type="file" id="audioFile" accept="audio/*">
+            <input type="file" id="lrcFile" accept=".lrc,.txt">
+            <button onclick="startKaraoke()">Play Karaoke</button>
+            <button class="alt" onclick="enableLiveMic()">Mic + Reverb: OFF</button>
+            <button class="alt" onclick="recordVideo()">Export Video (.WEBM)</button>
+        </div>
+    </div>
+    <script src="karaoke.js"></script>
+</body>
+</html>
